@@ -14,12 +14,13 @@ Task Manager is a comprehensive yet simple-to-use web application built with HTM
 ## Technical Implementation
 
 ### Project Structure
-
+```flow
 task-manager/
 │
 ├── index.html          # Main HTML document
 ├── styles.css          # CSS styling
 └── script.js           # JavaScript functionality
+```
 
 ### HTML Structure
 The application uses a clean HTML structure with the following key elements:
@@ -96,7 +97,9 @@ Each task is represented as an object with the following properties:
 ## Installation & Setup
 ## Download or Clone the Repository
 
-`git clone https://github.com/yourusername/task-manager.git`
+```git
+git clone https://github.com/yourusername/task-manager.git
+```
 
 ## Open the Application
 
